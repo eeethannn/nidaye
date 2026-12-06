@@ -83,5 +83,3 @@ payload:
   - '158.85.224.160/27'
   - '75.126.150.0/16'
   - '69.171.235.0/16'
-<script src="/cgi-bin/luci/admin/services/openclash/translate_js?f=common&v=0.48.002&l=zh-cn"></script>
-<link rel="stylesheet" href="/luci-static/resources/openclash/css/oc-common.css?v=0.48.002">
